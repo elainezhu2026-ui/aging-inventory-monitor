@@ -6,8 +6,9 @@ An AI-assisted business prototype for exploring aged inventory, prioritizing ris
 
 > 全部为模拟数据。100 个虚构 SKU、10 个示例品牌、4 个站点、39 天历史情景（2026-09-01 至 2026-10-09）。金额、销量、预测和行动记录均为演示内容，不代表任何企业真实数据或经营成果。
 
-<!-- VERIFIED_DEMO_LINK: Add the live URL after GitHub Pages deployment succeeds. -->
-**在线体验：** 待 GitHub Pages 部署验证后补充。下载本仓库并打开 `index.html` 也可体验。
+[**在线体验 · Live demo**](https://elainezhu2026-ui.github.io/aging-inventory-monitor/) · [**项目介绍 · Project overview**](https://elainezhu2026-ui.github.io/aging-inventory-monitor/about.html)
+
+下载本仓库并打开 `index.html` 也可体验。
 
 ## 解决什么问题
 
@@ -36,7 +37,7 @@ AI 辅助完成代码实现与调整；项目体现的是业务问题拆解、�
 4. 打开运营行动记录，选择 `100000001` 和 7 天观察窗口，查看模拟动作前后变化。
 5. 用“恢复演示数据”还原本浏览器的演示修改。
 
-更完整的讲解见 [项目案例说明](docs/case-study.md)。
+更完整的讲解见 [项目案例说明](case-study.md)。
 
 ## 数据与功能边界
 
