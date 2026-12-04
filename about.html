@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="朱奕蕾 Yilei Zhu：使用 AI 辅助编程，将库存风险识别、规则预警和行动复盘做成可交互的业务原型。">
+<title>项目介绍 · Aging Inventory Monitor · Yilei Zhu</title>
+<style>
+:root{color-scheme:light;--ink:#16362e;--muted:#4f665f;--line:#d7e4df;--green:#145b46;--light:#f0f7f4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-size:17px;line-height:1.75}a{color:var(--green);text-underline-offset:4px}main{max-width:1080px;margin:auto;padding:32px 28px 64px}nav{display:flex;justify-content:space-between;gap:16px;align-items:center;font-size:15px;padding-bottom:25px;border-bottom:1px solid var(--line)}.wordmark{font-weight:750;letter-spacing:.05em}.eyebrow{font-size:14px;font-weight:700;letter-spacing:.13em;color:var(--green);margin-top:60px}h1{font-size:clamp(36px,6vw,64px);line-height:1.16;letter-spacing:-.04em;max-width:900px;margin:18px 0 22px}h2{font-size:29px;line-height:1.35;margin:0 0 20px}h3{font-size:21px;line-height:1.4;margin:0 0 12px}.intro{max-width:740px;color:var(--muted);font-size:20px}.cta{display:inline-block;background:var(--green);color:white;border-radius:7px;padding:12px 22px;text-decoration:none;font-weight:650;margin:12px 0 32px}.notice{padding:18px 22px;border:1px solid #b8d4c7;border-radius:10px;background:var(--light);font-size:15px}.notice p{margin:4px 0}section{padding:44px 0;border-bottom:1px solid var(--line)}.flow{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}.flow p{margin:0;color:var(--muted)}.flow article{border-top:3px solid var(--green);padding-top:18px}.columns{display:grid;grid-template-columns:1fr 1fr;gap:48px}.caption{font-size:14px;color:var(--muted)}.steps{padding-left:24px}.steps li{padding:7px 0}footer{font-size:15px;color:var(--muted);padding-top:30px}.en{color:var(--muted)}:focus-visible{outline:3px solid #367caa;outline-offset:5px}@media(max-width:700px){main{padding:22px 20px 40px}.flow,.columns{grid-template-columns:1fr;gap:28px}.eyebrow{margin-top:38px}section{padding:32px 0}.intro{font-size:18px}nav{align-items:flex-start}nav a{white-space:nowrap}}
+</style>
+</head>
+<body><main>
+<nav aria-label="项目导航"><span class="wordmark">YILEI ZHU · 朱奕蕾</span><a href="index.html">交互看板</a></nav>
+<header>
+<div class="eyebrow">AI × BUSINESS × GLOBAL COMMERCE</div>
+<h1>把库存问题，<br>变成可以跟进的行动。</h1>
+<p class="intro">长库龄库存看板是一个 AI 辅助开发的业务原型。它把分散的库存指标、风险优先级与运营记录组织在一起，探索从发现问题到回看结果的工作流程。</p>
+<a class="cta" href="index.html">打开交互看板</a>
+<aside class="notice" aria-label="模拟数据说明"><p><strong>全部为模拟数据 · Synthetic data only</strong></p><p>100 个虚构 SKU、10 个示例品牌、4 个站点、39 天历史情景（2026-09-01 至 2026-10-09）。金额统一以 EUR 演示。任何指标或变化均不代表真实业务成果。</p></aside>
+</header>
+<section aria-labelledby="workflow"><h2 id="workflow">从“看见风险”到“解释变化”</h2>
+<div class="flow"><article><h3>识别来源</h3><p>按品牌、站点与 SKU 筛选，把库存总额拆成可以定位的问题。查看日期、变化状态和历史趋势。</p></article><article><h3>安排优先级</h3><p>结合模拟预测字段、销量与历史金额，由固定规则给出风险等级，并展示判定依据。</p></article><article><h3>回顾行动</h3><p>记录虚构的动作、日期和备注，选择观察窗口，检查后续变化、缺失数据和动作重叠。</p></article></div>
+</section>
+<section class="columns"><div><h2>我的贡献</h2><p>从业务使用者视角拆解需求，梳理指标口径、风险规则与交互流程，借助 AI 编程工具搭建并迭代网页原型。</p><p>这个作品连接了我的跨境电商实践、英文商务沟通与 AI 工具应用：先理解使用者需要做什么决策，再把思路做成可以讨论的方案。</p></div><div><h2>AI 在哪里发挥作用</h2><p>AI 用于辅助编码与迭代实现。看板运行时使用本地 JavaScript、预设模拟预测值与固定分级规则，没有在线模型调用或自行训练的预测模型。</p><p>这是个人作品原型。项目没有声称已在企业生产环境使用，也没有把模拟数据上的变化写成业务改善成绩。</p></div></section>
+<section id="walkthrough"><h2>三分钟体验路线</h2><ol class="steps"><li><strong>了解情景：</strong>先确认数据说明与历史日期，查看库存总额和变化。</li><li><strong>定位来源：</strong>切换品牌或站点，观察指标与明细如何变化。</li><li><strong>查看规则：</strong>打开风险预警，解释为什么某些模拟商品优先查看。</li><li><strong>回顾动作：</strong>打开运营行动记录，选择 SKU <code>100000001</code> 和 7 天观察窗口，查看模拟记录前后变化。</li><li><strong>恢复样例：</strong>体验结束后，可用“恢复演示数据”清除本浏览器的演示修改。</li></ol></section>
+<section class="columns"><div><h2>解释结果的边界</h2><p>行动前后变化不等于因果效果。预警阈值用于展示规则思路，真实业务需重新验证。趋势图跟随品牌、站点和 SKU，变化状态只影响当前明细及相关汇总。</p><p>样例 SKU 全局唯一；真实场景如存在同一商品跨站点，需先统一为站点与 SKU 的组合标识。</p></div><div><h2>演示如何保存</h2><p>演示动作仅保存在当前浏览器，使用 IndexedDB 或 localStorage，没有跨设备同步、登录账号或团队协作。</p><p>公开版关闭文件导入和整包导出，保留模拟明细下载与行动分析。请只填写虚构备注；清理站点数据也会清除演示修改。</p></div></section>
+<section lang="en"><h2>Business questions, made tangible.</h2><p class="en">I'm Yilei Zhu, an English major at South China Normal University, graduating in 2027. My interests span AI commercialization, business development and global commerce.</p><p class="en">This prototype brings together inventory risk exploration, explainable prioritization and action review. My focus is on framing the problem, defining useful metrics and shaping the experience, with AI tools assisting implementation. All records are synthetic; before-and-after changes do not establish causal impact.</p></section>
+<footer>朱奕蕾 · Yilei Zhu<br>AI-assisted prototyping · English business communication · Cross-border commerce<br><a href="index.html">体验看板</a> · <a href="README.md">README</a></footer>
+</main></body></html>
